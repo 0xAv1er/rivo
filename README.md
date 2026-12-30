@@ -78,7 +78,7 @@ Rivo 把设计和拍板权留在人手里，测试和验证也放在交付流程
 在 Claude Code 会话中依次运行：
 
 ```text
-/plugin marketplace add hixav1er/rivo
+/plugin marketplace add 0xAv1er/rivo
 /plugin install rivo@rivo
 ```
 
@@ -87,7 +87,7 @@ Rivo 把设计和拍板权留在人手里，测试和验证也放在交付流程
 在终端依次运行：
 
 ```sh
-codex plugin marketplace add hixav1er/rivo
+codex plugin marketplace add 0xAv1er/rivo
 codex plugin add rivo@rivo
 ```
 
@@ -96,7 +96,7 @@ codex plugin add rivo@rivo
 在终端运行：
 
 ```sh
-agy plugin install https://github.com/hixav1er/rivo
+agy plugin install https://github.com/0xAv1er/rivo
 ```
 
 各宿主分别通过 `.antigravity-plugin/` 与根目录 `hooks.json`（Antigravity）、`.claude-plugin/`（Claude Code / ZCode）、`.codex-plugin/`（Codex）加载同一套 `skills/`，并共享 `hooks/` 下的启动脚本。安装后开启新会话，说「用 Rivo」并描述需求即可。

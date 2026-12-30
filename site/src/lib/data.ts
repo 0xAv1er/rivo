@@ -1,5 +1,5 @@
-export const GH = 'https://github.com/hixav1er/rivo/blob/main/skills/'
-export const REPO = 'https://github.com/hixav1er/rivo'
+export const GH = 'https://github.com/0xAv1er/rivo/blob/main/skills/'
+export const REPO = 'https://github.com/0xAv1er/rivo'
 
 // 整次交付中的人机与独立视角协作节奏
 export const LANE = { you: 0, lead: 1, impl: 2, rev: 3 } as const
