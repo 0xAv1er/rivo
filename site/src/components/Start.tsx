@@ -4,9 +4,9 @@ import type { site } from '../i18n/site'
 type T = typeof site.zh
 
 const CMD = {
-  cc: ['/plugin marketplace add reflux-studio/rivo', '/plugin install rivo@rivo'],
-  codex: ['codex plugin marketplace add reflux-studio/rivo', 'codex plugin add rivo@rivo'],
-  agy: ['agy plugin install https://github.com/reflux-studio/rivo']
+  cc: ['/plugin marketplace add Xav1erSue/rivo', '/plugin install rivo@rivo'],
+  codex: ['codex plugin marketplace add Xav1erSue/rivo', 'codex plugin add rivo@rivo'],
+  agy: ['agy plugin install https://github.com/Xav1erSue/rivo']
 } as const
 
 type Host = keyof typeof CMD
